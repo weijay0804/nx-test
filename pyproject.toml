@@ -1,0 +1,15 @@
+[project]
+name = "NX-Stream-test"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "weijay", email = "weijay0804@gmail.com"},
+]
+dependencies = ["fastapi>=0.116.1", "uvicorn>=0.35.0", "httpx>=0.28.1", "websockets>=15.0.1", "python-multipart>=0.0.20"]
+requires-python = "==3.11.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
